@@ -1,0 +1,3 @@
+modules/addons/wallet/logs/*.log
+*.lock
+.DS_Store
